@@ -1,0 +1,12 @@
+===========Library Report=============
+
+Record 1
+Book Name :ABC_murders
+Author Name :Agatha
+Status :Not Available
+==========================================
+Record 2
+Book Name :Big_sleep
+Author Name :Raymond
+Status :Available
+==========================================
